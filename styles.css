@@ -1,0 +1,22 @@
+body {
+    margin: 20px;
+    font-family: Tahoma ;
+}
+.avatar {
+    width: 150px;
+}
+.card{
+    width: 400px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    margin: 0 auto;
+    text-align: center;
+    color: #FBFCFF;
+    background: #231123;
+}
+
+.border-blue{
+    border-right: 5px solid #F18F01;
+    border-bottom: 5px solid #F18F01;
+}
